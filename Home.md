@@ -1,0 +1,1 @@
+Estrategia analítica de información  
