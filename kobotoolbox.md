@@ -1,10 +1,10 @@
-¿Porque una centralización de datos en KoboToolbox?
+### ¿Porque una centralización de datos en KoboToolbox?
 
-Eficiencia en la gestión de datos: Al centralizar los datos en una plataforma como KoboToolbox, se elimina la necesidad de manejar múltiples fuentes de datos dispersas. Esto facilita la organización, el acceso y la gestión de los datos recolectados, lo que ahorra tiempo y recursos en comparación con la gestión descentralizada.
+* Eficiencia en la gestión de datos: Al centralizar los datos en una plataforma como KoboToolbox, se elimina la necesidad de manejar múltiples fuentes de de plataformas de recoleccion de infromacion. Esto facilita la organización, el acceso y la gestión de los datos recolectados, lo que ahorra tiempo y recursos en comparación con la gestión descentralizada.
 
-Consistencia y calidad de los datos: Al utilizar una única plataforma centralizada, se puede garantizar una mayor consistencia y calidad de los datos. Esto se logra mediante la estandarización de los formularios de recolección de datos, la validación de los datos ingresados y la capacidad de realizar controles y revisiones de calidad de manera más eficiente.
+* Consistencia y calidad de los datos: Al utilizar una única plataforma centralizada, se puede garantizar una mayor consistencia y calidad de los datos. Esto se logra mediante la estandarización de los formularios de recolección de datos, la validación de los datos ingresados y la capacidad de realizar controles y revisiones de calidad de manera más eficiente.
 
-Acceso y colaboración simplificados: La centralización de datos en KoboToolbox permite un acceso más sencillo y seguro a los datos para todos los miembros del equipo. Además, facilita la colaboración entre los diferentes usuarios que trabajan en el proyecto, ya que todos pueden acceder a los mismos datos actualizados en tiempo real.
+* Acceso y colaboración simplificados: La centralización de datos en KoboToolbox permite un acceso más sencillo y seguro a los datos para todos los miembros del equipo. Además, facilita la colaboración entre los diferentes usuarios que trabajan en los proyecto, ya que todos pueden acceder a los mismos datos actualizados en tiempo real por perfiles.
 
 Análisis y generación de informes: Al centralizar los datos en una única plataforma, se facilita el análisis y la generación de informes. KoboToolbox proporciona herramientas y funcionalidades para realizar análisis estadísticos, visualizaciones de datos y generar informes personalizados, lo que facilita la toma de decisiones basada en datos. 
 
